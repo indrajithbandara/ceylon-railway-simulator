@@ -1,0 +1,143 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ceylon-railway-simulator/routes/route-schema.json",
+  "title": "Ceylon Railway Simulator Route Schema (v2)",
+  "type": "object",
+  "required": ["id", "name", "status", "gaugeMm", "trackCount", "speedLimitKmh", "controlPoints", "stations", "signals"],
+  "properties": {
+    "id": { "type": "string", "minLength": 1 },
+    "name": { "type": "string", "minLength": 1 },
+    "status": { "type": "string", "enum": ["prototype", "draft", "partial-verified", "surveyed"] },
+    "description": { "type": "string" },
+    "sourceAttribution": { "type": "string" },
+    "gaugeMm": { "type": "number", "const": 1676 },
+    "trackCount": { "type": "integer", "minimum": 1, "maximum": 4 },
+    "speedLimitKmh": { "type": "number", "minimum": 10, "maximum": 140 },
+    "oceanSide": { "type": "string", "enum": ["left", "right", "none"] },
+    "metadata": {
+      "type": "object",
+      "properties": {
+        "schemaVersion": { "type": "number" },
+        "realLengthKm": { "type": "number" },
+        "electrified": { "type": "boolean" },
+        "signallingType": { "type": "string" },
+        "verifiedFields": { "type": "array", "items": { "type": "string" } },
+        "estimatedFields": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "controlPoints": {
+      "type": "array",
+      "minItems": 2,
+      "items": {
+        "type": "object",
+        "required": ["x", "y", "z"],
+        "properties": {
+          "x": { "type": "number" },
+          "y": { "type": "number" },
+          "z": { "type": "number" }
+        }
+      }
+    },
+    "speedRestrictions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["startM", "endM", "limitKmh", "label"],
+        "properties": {
+          "startM": { "type": "number" },
+          "endM": { "type": "number" },
+          "limitKmh": { "type": "number" },
+          "label": { "type": "string" },
+          "verification": { "type": "string", "enum": ["verified", "estimated"] }
+        }
+      }
+    },
+    "stations": {
+      "type": "array",
+      "minItems": 2,
+      "items": {
+        "type": "object",
+        "required": ["id", "name", "distanceM", "platformLengthM", "side"],
+        "properties": {
+          "id": { "type": "string" },
+          "name": { "type": "string" },
+          "code": { "type": "string" },
+          "distanceM": { "type": "number", "minimum": 0 },
+          "elevationM": { "type": "number" },
+          "platformLengthM": { "type": "number", "minimum": 20 },
+          "platformCount": { "type": "integer", "minimum": 1 },
+          "side": { "type": "string", "enum": ["left", "right"] },
+          "isPrototype": { "type": "boolean" },
+          "subtitle": { "type": "string" },
+          "architecture": { "type": "string", "enum": ["coastal", "heritage", "hub", "halt"] },
+          "stopMarkerOffsetM": { "type": "number" },
+          "coordinates": {
+            "type": "object",
+            "required": ["lat", "lon", "verified"],
+            "properties": {
+              "lat": { "type": "number" },
+              "lon": { "type": "number" },
+              "verified": { "type": "boolean" }
+            }
+          }
+        }
+      }
+    },
+    "signals": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "distanceM", "aspect"],
+        "properties": {
+          "id": { "type": "string" },
+          "distanceM": { "type": "number" },
+          "aspect": { "type": "string", "enum": ["clear", "caution", "stop"] },
+          "label": { "type": "string" }
+        }
+      }
+    },
+    "crossings": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "distanceM", "name"],
+        "properties": {
+          "id": { "type": "string" },
+          "distanceM": { "type": "number" },
+          "name": { "type": "string" },
+          "verification": { "type": "string", "enum": ["verified", "estimated"] }
+        }
+      }
+    },
+    "bridges": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "startM", "endM", "label"],
+        "properties": {
+          "id": { "type": "string" },
+          "startM": { "type": "number" },
+          "endM": { "type": "number" },
+          "label": { "type": "string" },
+          "style": { "type": "string", "enum": ["steel-girder", "concrete-canal", "lake-causeway"] },
+          "verification": { "type": "string", "enum": ["verified", "estimated"] }
+        }
+      }
+    },
+    "tracksideObjects": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "type", "startM", "endM", "side"],
+        "properties": {
+          "id": { "type": "string" },
+          "type": { "type": "string", "enum": ["seawall", "urban-block", "footbridge", "signal-gantry", "whistle-board", "milepost"] },
+          "startM": { "type": "number" },
+          "endM": { "type": "number" },
+          "side": { "type": "string", "enum": ["left", "right", "both"] },
+          "label": { "type": "string" }
+        }
+      }
+    }
+  }
+}

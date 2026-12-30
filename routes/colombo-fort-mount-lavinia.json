@@ -1,0 +1,203 @@
+{
+  "id": "colombo-fort-mount-lavinia",
+  "name": "Colombo Fort – Mount Lavinia (Coastal Line)",
+  "status": "partial-verified",
+  "description": "14.21 km double-track 1,676 mm broad-gauge coastal corridor featuring all 8 verified stations from Colombo Fort (FOT) to Mount Lavinia (MLV), Beira Lake and canal bridges, seawall boulders, urban skyline blocks, and oceanfront scenery.",
+  "sourceAttribution": "Station sequence, codes, elevations, and distances from Colombo Fort (14.21 km) cite Wikipedia 'List of railway stations in Sri Lanka by line' (Survey Dept. of Sri Lanka, 2006). Horizontal spline alignment, per-segment speed restrictions, crossings, and exact signal post positions are estimated pending surveyed engineering drawings.",
+  "gaugeMm": 1676,
+  "trackCount": 2,
+  "oceanSide": "right",
+  "speedLimitKmh": 75,
+  "metadata": {
+    "schemaVersion": 2,
+    "realLengthKm": 14.21,
+    "electrified": false,
+    "signallingType": "3-aspect colour-light (simplified CTC representation)",
+    "verifiedFields": [
+      "gaugeMm (1676 mm)",
+      "trackCount (double track Fort to Paiyagala South)",
+      "station sequence, codes, distances (Survey Dept. 2006)",
+      "station elevations (except Secretariat Halt)",
+      "Colombo Fort & Kompannaveediya coordinates",
+      "Kompannaveediya 2 platforms / 2 tracks",
+      "Beira Lake, Wellawatte Canal & Dehiwala Canal water crossings",
+      "non-electrified diesel operation"
+    ],
+    "estimatedFields": [
+      "horizontal curve geometry & controlPoints",
+      "intermediate station GPS coordinates (omitted, not fabricated)",
+      "per-segment speed restrictions",
+      "exact signal post locations & numbering",
+      "exact road level crossing positions",
+      "platform lengths and urban building footprints"
+    ]
+  },
+  "controlPoints": [
+    { "x": 0, "y": 4.87, "z": 0 },
+    { "x": -12, "y": 4.6, "z": -1200 },
+    { "x": -48, "y": 4.0, "z": -2820 },
+    { "x": -62, "y": 4.87, "z": -3970 },
+    { "x": 20, "y": 3.96, "z": -5320 },
+    { "x": 38, "y": 3.65, "z": -7320 },
+    { "x": 48, "y": 3.35, "z": -9420 },
+    { "x": 58, "y": 2.43, "z": -12120 },
+    { "x": 70, "y": 4.57, "z": -14310 },
+    { "x": 72, "y": 4.57, "z": -14520 }
+  ],
+  "speedRestrictions": [
+    { "startM": 0, "endM": 1600, "limitKmh": 40, "label": "Colombo Fort Terminal Exit (Estimated)", "verification": "estimated" },
+    { "startM": 2600, "endM": 4650, "limitKmh": 50, "label": "Beira Lake / Kompannaveediya Curves (Estimated)", "verification": "estimated" },
+    { "startM": 9200, "endM": 9850, "limitKmh": 60, "label": "Wellawatte Canal Approach (Estimated)", "verification": "estimated" },
+    { "startM": 11900, "endM": 12600, "limitKmh": 60, "label": "Dehiwala Canal Bridge Zone (Estimated)", "verification": "estimated" },
+    { "startM": 13900, "endM": 14600, "limitKmh": 40, "label": "Mount Lavinia Approach (Estimated)", "verification": "estimated" }
+  ],
+  "stations": [
+    {
+      "id": "fot",
+      "name": "Colombo Fort",
+      "code": "FOT",
+      "distanceM": 115,
+      "elevationM": 4.87,
+      "platformLengthM": 200,
+      "platformCount": 2,
+      "side": "right",
+      "isPrototype": false,
+      "architecture": "hub",
+      "subtitle": "FOT · KM 0.00 · 4.87 m",
+      "stopMarkerOffsetM": 40,
+      "coordinates": { "lat": 6.93361, "lon": 79.85083, "verified": true }
+    },
+    {
+      "id": "scr",
+      "name": "Secretariat Halt",
+      "code": "SCR",
+      "distanceM": 2835,
+      "elevationM": 4.0,
+      "platformLengthM": 130,
+      "platformCount": 2,
+      "side": "right",
+      "isPrototype": false,
+      "architecture": "halt",
+      "subtitle": "SCR · KM 2.72",
+      "stopMarkerOffsetM": 15
+    },
+    {
+      "id": "kpn",
+      "name": "Kompannaveediya",
+      "code": "KPN",
+      "distanceM": 3985,
+      "elevationM": 4.87,
+      "platformLengthM": 155,
+      "platformCount": 2,
+      "side": "right",
+      "isPrototype": false,
+      "architecture": "heritage",
+      "subtitle": "KPN · SLAVE ISLAND · KM 3.87",
+      "stopMarkerOffsetM": 20,
+      "coordinates": { "lat": 6.92361, "lon": 79.84944, "verified": true }
+    },
+    {
+      "id": "klp",
+      "name": "Kollupitiya",
+      "code": "KLP",
+      "distanceM": 5335,
+      "elevationM": 3.96,
+      "platformLengthM": 145,
+      "platformCount": 2,
+      "side": "right",
+      "isPrototype": false,
+      "architecture": "coastal",
+      "subtitle": "KLP · KM 5.22 · 3.96 m",
+      "stopMarkerOffsetM": 18
+    },
+    {
+      "id": "bpt",
+      "name": "Bambalapitiya",
+      "code": "BPT",
+      "distanceM": 7335,
+      "elevationM": 3.65,
+      "platformLengthM": 150,
+      "platformCount": 2,
+      "side": "right",
+      "isPrototype": false,
+      "architecture": "coastal",
+      "subtitle": "BPT · KM 7.22 · 3.65 m",
+      "stopMarkerOffsetM": 18
+    },
+    {
+      "id": "wte",
+      "name": "Wellawatte",
+      "code": "WTE",
+      "distanceM": 9435,
+      "elevationM": 3.35,
+      "platformLengthM": 155,
+      "platformCount": 2,
+      "side": "right",
+      "isPrototype": false,
+      "architecture": "coastal",
+      "subtitle": "WTE · KM 9.32 · 3.35 m",
+      "stopMarkerOffsetM": 20
+    },
+    {
+      "id": "dwl",
+      "name": "Dehiwala",
+      "code": "DWL",
+      "distanceM": 12135,
+      "elevationM": 2.43,
+      "platformLengthM": 160,
+      "platformCount": 2,
+      "side": "right",
+      "isPrototype": false,
+      "architecture": "coastal",
+      "subtitle": "DWL · KM 12.02 · 2.43 m",
+      "stopMarkerOffsetM": 20
+    },
+    {
+      "id": "mlv",
+      "name": "Mount Lavinia",
+      "code": "MLV",
+      "distanceM": 14325,
+      "elevationM": 4.57,
+      "platformLengthM": 175,
+      "platformCount": 2,
+      "side": "right",
+      "isPrototype": false,
+      "architecture": "heritage",
+      "subtitle": "MLV · KM 14.21 · 4.57 m",
+      "stopMarkerOffsetM": 25
+    }
+  ],
+  "signals": [
+    { "id": "cl-01", "distanceM": 420, "aspect": "clear", "label": "FOT-D" },
+    { "id": "cl-02", "distanceM": 2520, "aspect": "clear", "label": "SCR-A" },
+    { "id": "cl-03", "distanceM": 3680, "aspect": "caution", "label": "KPN-A" },
+    { "id": "cl-04", "distanceM": 4260, "aspect": "clear", "label": "KPN-D" },
+    { "id": "cl-05", "distanceM": 5640, "aspect": "clear", "label": "KLP-D" },
+    { "id": "cl-06", "distanceM": 7640, "aspect": "clear", "label": "BPT-D" },
+    { "id": "cl-07", "distanceM": 9760, "aspect": "caution", "label": "WTE-D" },
+    { "id": "cl-08", "distanceM": 11820, "aspect": "clear", "label": "DWL-A" },
+    { "id": "cl-09", "distanceM": 12440, "aspect": "clear", "label": "DWL-D" },
+    { "id": "cl-10", "distanceM": 14020, "aspect": "caution", "label": "MLV-A" },
+    { "id": "cl-11", "distanceM": 14450, "aspect": "stop", "label": "MLV-E" }
+  ],
+  "crossings": [
+    { "id": "lc-klp", "distanceM": 5690, "name": "Kollupitiya Coastal Crossing (Est.)", "verification": "estimated" },
+    { "id": "lc-wte", "distanceM": 9180, "name": "Wellawatte Station Approach Crossing (Est.)", "verification": "estimated" },
+    { "id": "lc-mlv", "distanceM": 13960, "name": "Mount Lavinia Crossing (Est.)", "verification": "estimated" }
+  ],
+  "bridges": [
+    { "id": "br-beira-n", "startM": 3280, "endM": 3430, "label": "Beira Lake North Crossing", "style": "lake-causeway", "verification": "verified" },
+    { "id": "br-beira-s", "startM": 4420, "endM": 4540, "label": "Beira Lake South Crossing", "style": "lake-causeway", "verification": "verified" },
+    { "id": "br-wte", "startM": 9690, "endM": 9780, "label": "Wellawatte Canal Bridge", "style": "concrete-canal", "verification": "verified" },
+    { "id": "br-dwl", "startM": 12360, "endM": 12455, "label": "Dehiwala Canal Bridge", "style": "steel-girder", "verification": "verified" }
+  ],
+  "tracksideObjects": [
+    { "id": "tw-fort-city", "type": "urban-block", "startM": 300, "endM": 4800, "side": "left", "label": "Colombo Commercial Corridor" },
+    { "id": "tw-galle-city", "type": "urban-block", "startM": 5200, "endM": 13900, "side": "left", "label": "Marine Drive / Galle Road Urban Strip" },
+    { "id": "tw-seawall-1", "type": "seawall", "startM": 4950, "endM": 9640, "side": "right", "label": "Coastal Granite Retaining Wall" },
+    { "id": "tw-seawall-2", "type": "seawall", "startM": 9840, "endM": 12320, "side": "right", "label": "Dehiwala Coastal Seawall" },
+    { "id": "tw-seawall-3", "type": "seawall", "startM": 12500, "endM": 14180, "side": "right", "label": "Mount Lavinia Beach Wall" },
+    { "id": "tw-gantry-1", "type": "signal-gantry", "startM": 410, "endM": 410, "side": "both", "label": "Fort South Signal Gantry" },
+    { "id": "tw-gantry-2", "type": "signal-gantry", "startM": 3970, "endM": 3970, "side": "both", "label": "Kompannaveediya Gantry" }
+  ]
+}
